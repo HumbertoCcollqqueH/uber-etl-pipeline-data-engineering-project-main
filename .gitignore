@@ -1,0 +1,27 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Salidas generadas
+output/
+*.log
+
+# Credenciales / configuración sensible
+*.json
+*.key
+.env
+io_config.yaml
+
+# Sistema
+.DS_Store
+Thumbs.db
